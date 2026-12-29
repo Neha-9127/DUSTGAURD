@@ -1,0 +1,8 @@
+{
+  "name": "Remix DustGuard",
+  "description": "Smart Dust Control \u0026 Powder Loss Mitigation Platform for GK Polymers Masterbatch Mixing",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
